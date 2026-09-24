@@ -71,7 +71,7 @@ class TestCenters:
         probe = random_np2(n_shanks=3)
         self.ops['xc'] = probe['xc']
         centers = x_centers(self.ops)
-        assert len(centers == 3)
+        assert len(centers) == 3
         true = np.array([22, 272, 522, 772])
         for c in centers:
             # Each center is within 2 microns of exactly one true center
